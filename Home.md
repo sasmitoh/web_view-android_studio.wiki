@@ -18,9 +18,9 @@ web view ini adalah basis yang dapat digunakan untuk menggulung browser web Anda
    <li>Create<b>activity_main.xml</b></li>
    <li>Edit <b>res=>values=>styles.xml</b></li>
    <li>Create <b>MainActivity.java</b></li>
-   <li>Create <b>AndroidManifest.xml</b></li>
    <li>Create <b>splashscreen.xml</b></li>
    <li>Create <b>Splashscreen.java</b></li>
+   <li>Create <b>AndroidManifest.xml</b></li>
 </ol>
 
  ### [Selanjutnya -->](https://github.com/sasmitoh/web_view-android_studio/wiki/1.-Create-New-Project) 
