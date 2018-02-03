@@ -23,7 +23,7 @@ web view ini adalah basis yang dapat digunakan untuk menggulung browser web Anda
    <li>Create <b>Splashscreen.java</b></li>
 </ol>
 
- ### --- [Selanjutnya](https://github.com/sasmitoh/web_view-android_studio/wiki/1.-Create-New-Project) -->
+ ### [Selanjutnya -->](https://github.com/sasmitoh/web_view-android_studio/wiki/1.-Create-New-Project) 
 
 
 
