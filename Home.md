@@ -14,9 +14,9 @@ web view ini adalah basis yang dapat digunakan untuk menggulung browser web Anda
 
 ## Langkah-langkah build web_view tokopedia 
 <ol>
-   <li>New project -> <b>Empty_Activity</b> </li>
-   <li>Create<b>activity_main.xml</b></li>
-   <li>Edit <b>res=>values=>styles.xml</b></li>
+   <li>New project <b>Empty_Activity</b> </li>
+   <li>Create <b>activity_main.xml</b></li>
+   <li>Edit <b>styles.xml</b></li>
    <li>Create <b>MainActivity.java</b></li>
    <li>Create <b>splashscreen.xml</b></li>
    <li>Create <b>Splashscreen.java</b></li>
